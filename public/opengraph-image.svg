@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#050914"/>
+  <g opacity=".18">
+    <path d="M0 120h1200M0 220h1200M0 320h1200M0 420h1200M0 520h1200M120 0v630M260 0v630M400 0v630M540 0v630M680 0v630M820 0v630M960 0v630M1100 0v630" stroke="#33e6ff"/>
+  </g>
+  <path d="M90 410V218h48.8L264 344.4V218h48.8v192H264L138.8 283v127H90Z" fill="url(#g)"/>
+  <text x="360" y="292" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="78" font-weight="900">Noxiqo</text>
+  <text x="360" y="370" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="500">Premium Digital Solutions for Modern Businesses</text>
+  <defs>
+    <linearGradient id="g" x1="80" x2="330" y1="200" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#33e6ff"/>
+      <stop offset=".52" stop-color="#2f7bff"/>
+      <stop offset="1" stop-color="#5df5c7"/>
+    </linearGradient>
+  </defs>
+</svg>

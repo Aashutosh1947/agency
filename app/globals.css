@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #050914;
+  color: #f8fafc;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(51, 230, 255, 0.28);
+  color: #ffffff;
+}
+
+@layer components {
+  .container {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .glass {
+    @apply rounded-lg border border-white/10 bg-white/[0.045] shadow-card backdrop-blur;
+  }
+
+  .form-label {
+    @apply flex flex-col gap-2 text-sm font-semibold text-slate-200;
+  }
+
+  .form-field {
+    @apply min-h-12 rounded-lg border border-white/10 bg-black/25 px-4 py-3 text-sm text-white outline-none transition placeholder:text-slate-500 focus:border-cyan/60 focus:ring-2 focus:ring-cyan/20;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
